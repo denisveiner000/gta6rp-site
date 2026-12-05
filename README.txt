@@ -1,6 +1,6 @@
-SEO PACKAGE — gta6-rp.com.ua (Ukrainian primary language)
+SEO PACKAGE — gta6-samp.com (Russian primary language)
 
 Upload index.html, robots.txt, sitemap.xml and favicon.ico to the repository root.
-After deployment, submit https://gta6-rp.com.ua/sitemap.xml in Google Search Console.
+After deployment, submit https://gta6-samp.com/sitemap.xml in Google Search Console.
 The project is an independent fan project, not an official Rockstar Games product.
 Google controls indexing and ranking; no placement is guaranteed.
